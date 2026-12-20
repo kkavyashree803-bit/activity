@@ -436,3 +436,34 @@ L=["kumar,1000","arun,2000","vijay,3000","tom,4000","zion,5000"]
 print(reduce(lambda a,b:int(a)+int(b),[var.split(",")[1] for var in L]))
 chars=["1","k","3","r","0","5","s","u",":","m","4"]
 print(reduce(lambda a,b:a+b,list(filter(lambda a: a in "krosum", chars))).upper()+"Labs")
+#-----------------------------------------------------------------------------------------------------------
+file = open("D:\\text1.txt", "r")
+data = file.read()
+print(data)
+file.close()
+#------------------------------------------------------------------------------------------------------
+file = open("D:\\text1.txt", "w")
+file.write("Hello Python\n")
+file.write("Welcome to File Handling")
+file.close()
+print("File written successfully")
+#-------------------------------------------------------------------------------------------------------------
+# 1. Write a file
+f = open("D:\\text1.txt", "w")
+f.write("Hello Python\n")
+f.write("Welcome to File Handling")
+f.close()
+# 2. Read a file
+f = open("D:\\text1.txt", "r")
+print("File Content:")
+print(f.read())
+f.close()
+# 3. Append a file
+f = open("D:\\text1.txt", "a")
+f.write("\nPython Programming")
+f.close()
+# 4. Read updated file
+f = open("D:\\text1.txt", "r")
+print("\nUpdated Content:")
+print(f.read())
+f.close()
